@@ -1,5 +1,5 @@
 // Game configuration
-const SERVER_URL = 'https://your-heroku-app.herokuapp.com'; // Replace with your Heroku app URL
+const SERVER_URL = 'https://peter-3d-game-server-a961cb8f95d0.herokuapp.com'; // Replace with your Heroku app URL
 const MOVEMENT_SPEED = 5;
 const JUMP_FORCE = 8;
 const GRAVITY = -20;
